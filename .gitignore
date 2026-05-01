@@ -1,0 +1,29 @@
+# Arquivos temporários
+*.tmp
+*.bak
+*.log
+
+# Logs gerados
+logs/
+*.log
+
+# Evidências geradas automaticamente
+evidencias/screenshots/*.png
+evidencias/screenshots/*.jpg
+evidencias/screenshots/*.jpeg
+
+# Arquivos sensíveis
+.env
+credentials.txt
+secrets.txt
+senhas.txt
+
+# Sistema operacional / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Python opcional para sistema de teste
+__pycache__/
+*.pyc
+.venv/
